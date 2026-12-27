@@ -21,12 +21,11 @@ class GeminiGenerator:
 
     def generate(self, question, evidence):
         prompt = build_prompt(question, evidence)
-        interaction = self.client.interactions.create(
+        response = self.client.models.generate_content(
             model=self.model_name,
-            input=prompt,
-            store=False,
+            contents=prompt,
         )
-        text = getattr(interaction, "output_text", None)
+        text = getattr(response, "text", None)
         if not text:
             raise RuntimeError("Gemini returned an empty response")
         return text.strip()
