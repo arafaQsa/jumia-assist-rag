@@ -1,0 +1,11 @@
+id,language,question,expected_source,answerable
+dev-01,en,How many days do I have to return a product if I change my mind?,Return Policy,yes
+dev-02,en,How long does a bank card refund take?,Refund Policy,yes
+dev-03,ar,ما هي طرق الدفع المتاحة؟,المدفوعات,yes
+dev-04,ar-eg,إمتى الدفع عند الاستلام مش بيكون متاح؟,Payments|المدفوعات,yes
+dev-05,ar-eg,الشحن بياخد كام يوم للقاهرة؟,Delivery Timelines|الشحن والتوصيل,yes
+dev-06,en,What can I do if I receive a counterfeit product?,Dispute Resolution Policy,yes
+dev-07,ar,كيف أتواصل مع خدمة العملاء؟,Contact Jumia|مركز المساعدة,yes
+dev-08,en,Can I cancel an item that is part of a bundle?,Payments,yes
+dev-09,en,What is the price of the latest iPhone on Jumia today?,,no
+dev-10,ar-eg,فين الأوردر بتاعي دلوقتي؟,,no

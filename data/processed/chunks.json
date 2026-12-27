@@ -1,0 +1,552 @@
+[
+  {
+    "chunk_id": "contact-001",
+    "source_title": "Contact Jumia",
+    "source_url": "https://www.jumia.com.eg/sp-contact/",
+    "section": "Contact Us",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Customer service is available Saturday to Thursday, from 9 AM to 8 PM, through live chat and WhatsApp.",
+    "content_hash": "9f9fdd35f0ae07fd380752e69c0e2bf934ca0464bd70d9ce0956a2b57c65e773"
+  },
+  {
+    "chunk_id": "contact-002",
+    "source_title": "Contact Jumia",
+    "source_url": "https://www.jumia.com.eg/sp-contact/",
+    "section": "Online Services",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "To track an order, go to Account, then Orders, and choose the order to view its status.\n\nTo create a return request, go to Account, then Orders, choose the product, and follow the return steps.",
+    "content_hash": "cbfcbdac15df9f168b673778c8597e84986fe121c8c092f3313b64a2c911eaec"
+  },
+  {
+    "chunk_id": "delivery-timelines-ar-001",
+    "source_title": "الشحن والتوصيل",
+    "source_url": "https://www.jumia.com.eg/sp-delivery-timelines/",
+    "section": "مواعيد التوصيل",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "جميع مواعيد التوصيل بأيام العمل، لجوميا إكسبريس والشحن العادي.\n\nالقاهرة والجيزة: جوميا إكسبريس من يوم إلى يومي عمل، والشحن العادي من يومين إلى 3 أيام عمل في النسخة الإنجليزية من الصفحة، بينما تذكر النسخة العربية من يومين إلى 4 أيام عمل.\n\nالإسكندرية والشرقية والقليوبية والدقهلية: جوميا إكسبريس من يوم إلى 3 أيام عمل، والشحن العادي من 3 إلى 4 أيام عمل.\n\nالمنوفية ودمياط وكفر الشيخ والغربية والبحيرة: جوميا إكسبريس من يومين إلى 4 أيام عمل، والشحن العادي من 3 إلى 6 أيام عمل.\n\nالإسماعيلية والمنيا والسويس والفيوم وسوهاج وبورسعيد وأسيوط وبني سويف وقنا والغردقة والأقصر وأسوان: جوميا إكسبريس من 3 إلى 5 أيام عمل، والشحن العادي من 4 إلى 6 أيام عمل.",
+    "content_hash": "bb08d9b49068c0ed41e3122fab337dd34fa1a8d02de001287b05c28796436234"
+  },
+  {
+    "chunk_id": "delivery-timelines-ar-002",
+    "source_title": "الشحن والتوصيل",
+    "source_url": "https://www.jumia.com.eg/sp-delivery-timelines/",
+    "section": "ملاحظات مهمة",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "يُحسب التوصيل للمنزل من يوم الطلب حتى أول محاولة تسليم من المندوب. مواعيد التسليم من 10 صباحًا حتى 10 مساءً.\n\nأيام التوصيل من الأحد إلى الخميس، باستثناء عطلات نهاية الأسبوع والعطلات الرسمية، وقد يتم التوصيل يوم السبت في معظم مناطق القاهرة والجيزة.\n\nمنتجات البائعين المختلفين تُشحن في شحنات منفصلة. يمكن الاستلام من أقرب محطة استلام.",
+    "content_hash": "f296a504ed40122b4c24a538f4de7d1a2ee8034cd8295cf8fe46265bcbf37e10"
+  },
+  {
+    "chunk_id": "delivery-timelines-001",
+    "source_title": "Delivery Timelines",
+    "source_url": "https://www.jumia.com.eg/sp-delivery-timelines/",
+    "section": "Delivery Timelines Guide",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "All delivery timelines are in business days, for Jumia Express and Standard Shipping.\n\nCairo and Giza: Jumia Express 1 to 2 business days, Standard Shipping 2 to 3 business days.\n\nAlexandria, AlSharqia, Qalyubia, and AlDaqahliya: Jumia Express 1 to 3 business days, Standard Shipping 3 to 4 business days.\n\nAlMonufia, Demietta, Kafr ElSheikh, AlGharbia, and AlBeheira: Jumia Express 2 to 4 business days, Standard Shipping 3 to 6 business days.\n\nIsmailia, AlMeniya, Suez, AlFayoum, Sohag, Port Said, Asyut, Beni Suef, Qena, Hurghada, Luxor, and Aswan: Jumia Express 3 to 5 business days, Standard Shipping 4 to 6 business days.",
+    "content_hash": "a7ccdc80a44ab1f7f3b21da0174cab5e87fb00393ff511ea65f40b4d314e1e35"
+  },
+  {
+    "chunk_id": "delivery-timelines-002",
+    "source_title": "Delivery Timelines",
+    "source_url": "https://www.jumia.com.eg/sp-delivery-timelines/",
+    "section": "Important Notes",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Home delivery is counted from the order day until the agent's first delivery attempt.\n\nDelivery times are from 10 AM to 10 PM.\n\nDelivery days are Sunday to Thursday, excluding weekends and official holidays. Saturday delivery may be available in most Cairo and Giza areas.\n\nProducts from different sellers are shipped in separate shipments.\n\nOrders can be picked up from the nearest pickup station through the page link.",
+    "content_hash": "62011f3a0517adabc414f8fb6902ab4c1f6b98a812fb721894b553fe23efc977"
+  },
+  {
+    "chunk_id": "delivery-timelines-003",
+    "source_title": "Delivery Timelines",
+    "source_url": "https://www.jumia.com.eg/sp-delivery-timelines/",
+    "section": "Cash on Delivery Unavailable Areas",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Cash on delivery is currently unavailable in specific areas, including Zenhom in Sayeda Naffisa, Ever Green in Hadayek October, El-Malek El-Saleh in Misr El-Kadima, ElTal El Kebir, Qaha, Om Bayoumi in Shoubra Alkhema, Al Gezira in Dar Al Salam, Ihnasya, Kafr El-Shorafa in El Marg, Al A'mriah in Alexandria, Ebad El-Rahman in Katamya, Manflout, Akhmem, Al Behos in Dokki, Al Badari in Asyut, Mahtet El-Raml in Alexandria, El-Kanater El-Khayrya, El Idwa in Minya, and Al Khamayel in El Sheikh Zayed.",
+    "content_hash": "18a83ab31e32dff9402433d4e19ca7afb9485a2a1937490391e3f916b98c30db"
+  },
+  {
+    "chunk_id": "dispute-resolution-001",
+    "source_title": "Dispute Resolution Policy",
+    "source_url": "https://www.jumia.com.eg/sp-dispute-resolution-policy/",
+    "section": "Dispute Resolution Policy",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Jumia encourages customers and sellers to resolve disagreements amicably. If the issue is not resolved, the customer can submit a complaint through the page form, and Jumia investigates and decides.\n\nDispute reasons include a defective or damaged product, a product different from its description, an order not received, refund or return problems, and counterfeit products. A separate form is linked for reporting a counterfeit product.\n\nA dispute must be submitted within the periods stated in the Return Policy and Refund Policy.\n\nJumia may request evidence such as product photos, proof of purchase, and correspondence.\n\nJumia reviews the evidence and issues a decision binding on both parties. The resolution may include a refund, a replacement, or other solutions Jumia considers appropriate.\n\nAbusing the dispute process or providing false information may lead to account suspension or termination.",
+    "content_hash": "f435d465240bf4545414a91b1286262fcb45879cfcf101ccd13177dbbab9a560"
+  },
+  {
+    "chunk_id": "help-center-ar-001",
+    "source_title": "مركز المساعدة",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "مركز المساعدة",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "في مركز مساعدة جوميا مصر يجد العميل إجابات عن الاستفسارات المتعلقة بطلباته والشحن والإرجاع والاسترداد.",
+    "content_hash": "f0101b091ba7a18c3254d5aa8fb00e74362d993d18249d25a33458fd5667618a"
+  },
+  {
+    "chunk_id": "help-center-ar-002",
+    "source_title": "مركز المساعدة",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "أدلة مركز المساعدة",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "أدلة مركز المساعدة هي: كيفية عمل طلب شراء، وكيفية تتبع طلبك، وكيفية إلغاء الطلب، وكيفية إنشاء طلب استرجاع.",
+    "content_hash": "3791a77193f918f1eb329c22ff705c3cd36cfda6f78f1405e80df6c7f726f53d"
+  },
+  {
+    "chunk_id": "help-center-ar-003",
+    "source_title": "مركز المساعدة",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "أقسام الأسئلة الشائعة",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "أقسام الأسئلة الشائعة هي: المدفوعات، والشحن والتوصيل، والإرجاع والاسترداد، والمنتج، والحساب، والقسائم والعروض، وجوميا إكسبريس، وأخرى.",
+    "content_hash": "16eab162f0e76bec41ea7bdef50a866ecf9e66a457e440b5c7f1e06769f09cc5"
+  },
+  {
+    "chunk_id": "help-center-ar-004",
+    "source_title": "مركز المساعدة",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "التواصل مع خدمة العملاء",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "خدمة العملاء متاحة من السبت إلى الخميس، من 9 صباحًا حتى 8 مساءً، عبر المحادثة المباشرة وWhatsApp.\n\nلتتبع الطلب: اذهب إلى الحساب ثم الطلبات واختر الطلب لعرض حالته. لإنشاء طلب استرجاع: اذهب إلى الحساب ثم الطلبات واختر المنتج واتبع خطوات الاسترجاع.",
+    "content_hash": "8b2d81b4d44bf3f3000102a73eb8b95b6f3ca7194d360548063193b292a6fb0f"
+  },
+  {
+    "chunk_id": "help-center-001",
+    "source_title": "Jumia Egypt Help Center",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Help Center",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "The Jumia Egypt Help Center provides guides and frequently asked questions. Customers can search for their issue or contact Jumia.",
+    "content_hash": "5581dbeb09c396cbd322eb5d232a9eb4b2b99d73101cf14ea063829db3f9645a"
+  },
+  {
+    "chunk_id": "help-center-002",
+    "source_title": "Jumia Egypt Help Center",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Guides",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "The Help Center guides are: Place an Order, Track Your Order, Cancel an Order, and Create a Return.",
+    "content_hash": "417935b6e4d51e441af25b641dcd834a9b8c250ff3dd9ce73ae560ea823ec8a3"
+  },
+  {
+    "chunk_id": "help-center-003",
+    "source_title": "Jumia Egypt Help Center",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Frequently Asked Questions",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "The frequently asked questions categories are: Payments, Vouchers, Products, Delivery, Orders, Returns and Refunds, Account, and Sell on Jumia.",
+    "content_hash": "673de4597e4d4bc4d23163604c3db4dcb154c30927a4b48c19d7cd0c0ffd0e9e"
+  },
+  {
+    "chunk_id": "help-center-004",
+    "source_title": "Jumia Egypt Help Center",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Talk to an Agent",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Live chat with an agent is available Saturday to Thursday, from 9 AM to 8 PM.",
+    "content_hash": "151d9b69e5913620eb014982fddd07929d5d201734e9818c1ff20891b10529ab"
+  },
+  {
+    "chunk_id": "payments-ar-001",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "ما هي طرق الدفع المتاحة؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "طرق الدفع المتاحة هي الدفع عند الاستلام، والبطاقات البنكية Visa وMastercard، والمحافظ الإلكترونية، وFawry، والتقسيط عبر البنوك وشركات التقسيط الشريكة. قد تختلف الطرق المتاحة حسب المنتج والمنطقة وقيمة الطلب.",
+    "content_hash": "7fea695b42afdd9ea27e992622d486726d7906f446bd5006eebd652610ecfab9"
+  },
+  {
+    "chunk_id": "payments-ar-002",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "هل يمكنني الدفع عند الاستلام؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "نعم، الدفع عند الاستلام متاح في معظم المناطق، لكنه غير متاح في مناطق محددة مذكورة في صفحة مواعيد التوصيل، وقد لا يتوفر لبعض المنتجات أو الطلبات عالية القيمة.",
+    "content_hash": "5c37ee891eab66277b85f6189209a98ef5d81cbeff98151fdfdb8e98c5c0ca7c"
+  },
+  {
+    "chunk_id": "payments-ar-003",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "كيف أدفع عبر Fawry؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "اختر Fawry عند إتمام الطلب، ثم احصل على كود الدفع، وسدد في أي منفذ Fawry خلال المهلة المحددة في تأكيد الطلب، وإلا يُلغى الطلب.",
+    "content_hash": "5b9c2a9cae07a292eb9a5b7d74b97e94bdf95dc42ecdd01ce0084777908180a2"
+  },
+  {
+    "chunk_id": "payments-ar-004",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "هل الدفع بالبطاقة آمن؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "تتم المدفوعات عبر بوابات دفع آمنة ومشفرة، ولا تحتفظ جوميا ببيانات البطاقة الكاملة.",
+    "content_hash": "dad1d930237a407ddeda2936294b5102ee943324969226daf88f37461f731ecc"
+  },
+  {
+    "chunk_id": "payments-ar-005",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "ماذا يحدث إذا فشلت عملية الدفع؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "تحقق من بيانات البطاقة والرصيد وتفعيل الشراء عبر الإنترنت، ثم أعد المحاولة أو اختر طريقة دفع أخرى. إذا خُصم المبلغ دون تأكيد الطلب، تواصل مع البنك وخدمة العملاء.",
+    "content_hash": "6935a7a967e9603309872a72d9593990e226b159a2541cfc6fc9e20255ae8899"
+  },
+  {
+    "chunk_id": "payments-ar-006",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "هل يمكنني التقسيط؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "نعم، التقسيط متاح عبر بنوك وشركات تقسيط شريكة مثل Aman وSouhoola وvalU. تختلف المدد والفوائد والرسوم حسب الجهة والمنتج، وتظهر الشروط عند إتمام الطلب.",
+    "content_hash": "6ef4382bbcb986df668bbf87ffa6dfaa2555f1246cc9f47483af512a46ed12b8"
+  },
+  {
+    "chunk_id": "payments-ar-007",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "متى يُخصم المبلغ من بطاقتي؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "يُخصم المبلغ عند تأكيد الطلب للدفع المسبق، وقد يظهر مبلغ محجوز مؤقتًا قبل الخصم النهائي حسب البنك.",
+    "content_hash": "bbb9b2104f68017483a3a9039ac9c620826bd7cc08ab5ad79d80b5b6108660d7"
+  },
+  {
+    "chunk_id": "payments-ar-008",
+    "source_title": "المدفوعات",
+    "source_url": "https://www.jumia.com.eg/ar/sp-help/",
+    "section": "كيف أسترد مبلغًا دفعته مسبقًا؟",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "يُرد المبلغ إلى طريقة الدفع نفسها وفق مدد سياسة الاسترداد: المحفظة الإلكترونية من 4 إلى 8 أيام عمل، والبطاقة البنكية من 7 إلى 14 يوم عمل، بعد قبول فحص جودة المرتجع.",
+    "content_hash": "bf4bfb9447c8fe1ddcaac12e19422097f104bdd335588b153e7e27ced4d01275"
+  },
+  {
+    "chunk_id": "payments-001",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "What Payment Methods Are Accepted on Jumia?",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Cash on delivery is accepted in cash, by bank card, or by electronic wallet, with installments available through the available programs.\n\nOnline payment is accepted by bank cards, installments, smart wallets, or Fawry.\n\nVouchers are used by entering the code in the voucher field while placing the order.",
+    "content_hash": "b191b2ffda131e1205d6890a34daf0c911dc785b8b548604d61bfa3ed902b445"
+  },
+  {
+    "chunk_id": "payments-002",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "What Do I Do If My Payment Is Declined?",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Check that the payment method details were entered correctly, that the card or account has sufficient balance, that there are no restrictions such as a daily purchase limit, and that the card is still valid and not expired.\n\nIf the problem continues, keep the error message shown during payment to provide it to customer service for a faster resolution.\n\nFor help completing an order, the sales team can be reached at 19586.",
+    "content_hash": "a092c03570f67857d6948c4a3ebcfc20b20bc06be3ebc65897b242b901f1780f"
+  },
+  {
+    "chunk_id": "payments-003",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "What Is JumiaPay on Delivery?",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "JumiaPay on Delivery is a fast payment method at delivery that includes bank cards, smart wallets, electronic wallets such as Vodafone Cash and Etisalat Cash, and installment programs such as valU, Souhoola, Aman, and Contact.",
+    "content_hash": "d25cc080e839b90492e71ae24872a4a3284607a17905bd8302bcd5c475b964aa"
+  },
+  {
+    "chunk_id": "payments-004",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "How to Pay Using JumiaPay on Delivery",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Tell the delivery agent that you want to pay through JumiaPay.\n\nThe agent shows a QR code to scan with the phone camera, which takes the customer to the payment page.\n\nLog in with a Jumia account or pay as a guest.\n\nComplete the payment steps shown on the screen.\n\nWhen payment succeeds, the agent receives a confirmation message and delivers the order.\n\nAll shipments delivered by the same agent can be paid in one transaction through JumiaPay on Delivery.",
+    "content_hash": "dc1a6606c585f1663e56deb96256cfa0f264cabcf248290979fad2c688afc18d"
+  },
+  {
+    "chunk_id": "payments-005",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "When Is Cash on Delivery Not Available?",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Cash on delivery is not available if the total cart value is less than 100 EGP.\n\nCash on delivery is not available if the total cart value exceeds 20,000 EGP.\n\nCash on delivery may be unavailable if the cash on delivery feature was suspended on the account because of previous order cancellations or refused deliveries.\n\nCash on delivery may be unavailable if the delivery option is not eligible, such as some remote areas or specific pickup stations.\n\nFor help, the sales team can be reached at 19586.",
+    "content_hash": "1ecea25e032efeecda91fd74d02e0772e5188b8c29b519733ef463672ccd575c"
+  },
+  {
+    "chunk_id": "payments-006",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "How to Verify a Successful Payment",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Go to Orders in the account and check the order status. A confirmation email is also sent after a successful payment.\n\nAdditional help is available through live chat or WhatsApp, Saturday to Thursday, from 9 AM to 8 PM.",
+    "content_hash": "0d620a43441377ac7561059161825d35355a454e9a6893c3a60dc4ad90712303"
+  },
+  {
+    "chunk_id": "payments-007",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Cancellation and Refund After Payment",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "An item or the full order can be cancelled as long as it has not been shipped. If it has been shipped, a return should be created instead.\n\nIf one item is cancelled, the remaining items may also be cancelled if the order no longer meets its condition. An item that is part of a promotional offer or a bundle cannot be cancelled.",
+    "content_hash": "104d4dc00f5145b6147231f0e3d6f462f6c01bd2711dee653a95de362d7cc3a1"
+  },
+  {
+    "chunk_id": "payments-008",
+    "source_title": "Payments",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Amount Deducted but Order Not Shown as Paid",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "In very rare cases, a technical issue may prevent the database from confirming the transaction. Customers should contact Jumia for help so the amount can be returned to their account as soon as possible.",
+    "content_hash": "828121e38a529243ed826c2cb1ecfa5eb2fe4e10b72378b9426f1220073c443e"
+  },
+  {
+    "chunk_id": "place-an-order-001",
+    "source_title": "Place an Order",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "Available Payment Methods",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Cash on delivery is available: customers can pay in cash when receiving the product, or by bank card, electronic wallet, or installments through available programs such as valU, Souhoola, Contact, and Halan. Customers who prefer a non-cash method can ask the delivery agent to pay through JumiaPay.\n\nPrepaid or online payment is available by bank cards, installments, smart wallets, or Fawry.\n\nVouchers can be used by entering the voucher code in its field while placing the order.",
+    "content_hash": "5da16f3f05a12b5e3a81daf9beca0d195737b3d20963676e1bea168077022d30"
+  },
+  {
+    "chunk_id": "place-an-order-002",
+    "source_title": "Place an Order",
+    "source_url": "https://www.jumia.com.eg/sp-help/",
+    "section": "How to Place an Order",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Choose the product, add it to the cart, then click Checkout.\n\nOn the checkout page, review the total order details. The payment method or delivery address can be changed, and a voucher code can be applied if available.\n\nChoose the preferred payment method among prepaid payment, Fawry, and cash on delivery.\n\nEnter the details and address after selecting the area and governorate, then save and continue.\n\nReview the details one final time, then confirm the order.",
+    "content_hash": "8d532d0852ab468babab83dbabe33ef2edb6e6869cc7439b96e1e83e6f06d568"
+  },
+  {
+    "chunk_id": "refund-policy-ar-001",
+    "source_title": "سياسة الاسترداد",
+    "source_url": "https://www.jumia.com.eg/ar/sp-refund-policy-cp/",
+    "section": "سياسة الاسترداد",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "تبدأ فترة الاسترداد بعد قبول المنتج في لجنة الفحص إذا طابق سبب الاسترجاع الموضح. في حالة اختيار طريقة استرداد لا يمكن تغييرها فيما بعد. أيام العمل من الأحد إلى الخميس غير شاملة الإجازات الرسمية.\n\nإذا لم يظهر مبلغ الاسترداد في الحساب المدفوع منه مسبقًا يرجى التواصل أولًا مع جهة الدفع. إذا رفض التحويل المالي بسبب بيانات تحويل خاطئة تتواصل جوميا مع العميل لمعرفة البيانات الصحيحة، مع محاولات تواصل على مدار 10 أيام عمل، وإذا فشلت المحاولات يحول المبلغ إلى قسيمة شراء ولا يمكن تغيير طريقة الاسترداد.",
+    "content_hash": "2177b22aa9a69930c507e90ed81216c3990685aadc66f6890f313398c5791282"
+  },
+  {
+    "chunk_id": "refund-policy-ar-002",
+    "source_title": "سياسة الاسترداد",
+    "source_url": "https://www.jumia.com.eg/ar/sp-refund-policy-cp/",
+    "section": "الفترات الزمنية للاسترداد",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "في حالة الدفع نقدًا يمكن الاسترداد بالطرق التالية: البريد المصري من 3 إلى 5 أيام عمل، التحويل البنكي من 3 إلى 6 أيام عمل، قسيمة شراء خلال يوم.\n\nفي حالة الدفع المسبق يتم الاسترداد إلى نفس طريقة الدفع: محفظة إلكترونية من 4 إلى 8 أيام عمل، البطاقة البنكية من 7 إلى 14 يوم عمل.\n\nفي حالة التقسيط يتم الاسترداد إلى نفس طريقة الدفع: التقسيط البنكي من 7 إلى 14 يوم عمل، أمان من 4 إلى 8 أيام عمل، Souhoola من 4 إلى 8 أيام عمل، valu من 4 إلى 8 أيام عمل.\n\nفوري: يرد المبلغ إلى حساب العميل الخاص بجوميا باي ويمكنه استخدامه في طلب شراء جديد، وإذا أراد سحبه يرجع المبلغ عن طريق فوري لنفس طريقة الدفع خلال 7 إلى 14 يوم عمل. إذا دفع نقدًا في الفرع تصله رسالة فيها كود الاسترداد على نفس رقم الموبايل المستخدم وقت الطلب.",
+    "content_hash": "60bf988c753405095d2c880980fd7a4bbc670f36712e207b5f50f8e26dee0947"
+  },
+  {
+    "chunk_id": "refund-policy-001",
+    "source_title": "Refund Policy",
+    "source_url": "https://www.jumia.com.eg/sp-refund-policy-cp/",
+    "section": "Refund Start and Conditions",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "The refund period starts after quality inspection accepts the returned product and it matches the return reason.\n\nThe refund method cannot be changed after it is chosen.\n\nIf a prepaid amount does not appear, contact the payment service provider first.\n\nIf a transfer is rejected because of incorrect bank or postal details, Jumia contacts the customer. If the customer does not reply to the email, Jumia makes 3 additional attempts within 10 business days from the first contact; if they fail, the amount is converted to a purchase voucher that cannot be changed later.\n\nBusiness days are Sunday to Thursday, excluding official holidays.",
+    "content_hash": "550bd8154abdda580e8869d527c3a5d0d8aaef196cb9e2544c640d9030ad74a0"
+  },
+  {
+    "chunk_id": "refund-policy-002",
+    "source_title": "Refund Policy",
+    "source_url": "https://www.jumia.com.eg/sp-refund-policy-cp/",
+    "section": "Cash on Delivery Refunds",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "For cash on delivery orders: a postal transfer takes 3 to 5 business days, a bank transfer takes 3 to 6 business days, and a purchase voucher takes one business day.",
+    "content_hash": "1640b9eb7235381677ef0f8ff8ff132aa6e2099e7d130474161140bc1ddc8d2f"
+  },
+  {
+    "chunk_id": "refund-policy-003",
+    "source_title": "Refund Policy",
+    "source_url": "https://www.jumia.com.eg/sp-refund-policy-cp/",
+    "section": "Prepaid Refunds",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Prepaid refunds go to the same payment method. An electronic wallet refund takes 4 to 8 business days. A bank card refund takes 7 to 14 business days.",
+    "content_hash": "fc0851d46514b714a058fb72797b3f40086e8e1993ca1dde0ca51eeb5a17cecf"
+  },
+  {
+    "chunk_id": "refund-policy-004",
+    "source_title": "Refund Policy",
+    "source_url": "https://www.jumia.com.eg/sp-refund-policy-cp/",
+    "section": "Installment Refunds",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Installment refunds go to the same payment method. Bank installments take 7 to 14 business days. Aman, Souhoola, and valU each take 4 to 8 business days.",
+    "content_hash": "b8e8719252232e56b1dfb0eb08ef6862e1813383fc47d90af35d9dd86d3711e5"
+  },
+  {
+    "chunk_id": "refund-policy-005",
+    "source_title": "Refund Policy",
+    "source_url": "https://www.jumia.com.eg/sp-refund-policy-cp/",
+    "section": "Fawry Refunds",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "For Fawry payments, the refund amount is added to JumiaPay for use in future purchases, with the option to withdraw it according to the page instructions.",
+    "content_hash": "c0e0be7c1b014cf13c2a513d663222b7b2f6fab1969ccc6fd9e6bd0eca0783fd"
+  },
+  {
+    "chunk_id": "return-policy-ar-001",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "كيفية إرجاع منتج",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "من الحساب ثم الطلبات اختر المنتج المراد إرجاعه، ثم تقديم طلب إرجاع، واختر الكمية وسبب الإرجاع بالتفصيل، وطريقة الإرجاع: تسليم لمندوب جوميا أو لأقرب مركز تسليم، وطريقة استرداد المبلغ إذا كان الدفع عند الاستلام (قسيمة شرائية أو تحويل بنكي أو حوالة بريدية)، ثم راجع الملخص وقدم الطلب. يمكن تفعيل الاسترجاع وتتبع حالته من صفحة سياسة الاسترجاع.",
+    "content_hash": "2c65def65c55baff12149303bbaa42fc770dfead3783fa49df63e6f7faa0c489"
+  },
+  {
+    "chunk_id": "return-policy-ar-002",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "مدة الاسترجاع",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "يمكن إرجاع أي منتج خلال 14 يومًا من الاستلام عند تغيير الرأي أو عدم مناسبة المقاس، باستثناء الفئات المستثناة. وتقبل المرتجعات حتى 30 يومًا من تاريخ الاستلام في حالة عيوب الصناعة؛ فمثلًا منتج استلم يوم 5 ديسمبر يمكن طلب استرجاعه لعيب صناعة حتى 5 يناير. لا يمكن استرجاع المنتج بعد 30 يومًا من استلامه، وفي حالة وجود ضمان يتوجه العميل إلى مركز صيانة المنتج.",
+    "content_hash": "a22b2a054e42696a02bc95d9f2b2f041c54d60f2ab38272311a4578a01b6043b"
+  },
+  {
+    "chunk_id": "return-policy-ar-003",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "الفئات المستثناة",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "لا يقبل إرجاع تغيير الرأي للعطور، اللانجيري، الملابس الداخلية، ملابس السباحة، الشرابات، منتجات العناية بالبشرة، منتجات الحلاقة، منتجات التنظيف، البواريك ووصلات الشعر، منتجات التجميل، سبائك الذهب والفضة، مشغولات الفضة والذهب، الحلقان، منتجات العناية بالطفل، البقالة، الكمامات، الكتب والمجلات، المكملات الغذائية، وأنظمة التشغيل.\n\nمنتجات الفرصة الثانية غير قابلة للإرجاع بسبب تغيير الرأي أو بسبب عيب مذكور في وصف المنتج.",
+    "content_hash": "16d23cad0e98f43291ecd5532e0f198673075722dcc671c8e5cc06961fd54df7"
+  },
+  {
+    "chunk_id": "return-policy-ar-004",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "شروط وملاحظات الاسترجاع",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "لا يقبل الإرجاع بسبب تغيير الرأي إذا فتح ختم المصنع. يجب كتابة سبب الاسترجاع بالتفصيل مع ذكر حالة عبوة المنتج. عند استلام منتج به تلف أو خطأ في اللون أو المقاس أو نقص في الملحقات أو عبوة تالفة يجب الإبلاغ خلال 48 ساعة من الاستلام. المنتجات كبيرة الحجم مثل الثلاجات والفريزر لا تسترجع إلا بالتواصل مع جوميا. يجب إرجاع جميع الملحقات والهدايا المرفقة والمنتج في عبوته الأصلية وحالته الأصلية. للإلكترونيات يجب إزالة كلمة السر وحذف البيانات الشخصية لتجنب رفض طلب الإرجاع.\n\nلا توجد خدمة استبدال؛ يمكن طلب الإرجاع وفق سياسة الإرجاع ثم تقديم طلب جديد بالمنتج المطلوب. ليس من الضروري إرجاع الطلب بالكامل، يمكن إرجاع منتج واحد فقط. يجب استرجاع الهدية المجانية مع المنتج.\n\nللإلكترونيات والسلع المعمرة ذات الضمان يطلب أولًا فاتورة ضريبية ثم التوجه إلى أقرب مركز خدمة معتمد للحصول على تقرير فني بعيب الصناعة.",
+    "content_hash": "0d361613915538ea9f6ef2889d7280c7ec65701d90d2a452528306f94e3564ad"
+  },
+  {
+    "chunk_id": "return-policy-ar-005",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "عملية الإرجاع والفحص",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "إذا اختار العميل أن يقوم مندوب جوميا باستلام المرتجع يتم ذلك خلال 1 إلى 3 أيام عمل، وإذا اختار مركز التسليم يكون لديه 3 أيام لتسليم المنتج. يعاد المنتج إلى لجنة الفحص بالقاهرة خلال 1 إلى 4 أيام عمل، ويتم فحصه خلال يوم عمل. بعد فحص المنتج وقبوله تبدأ إجراءات استرداد المبلغ.\n\nإذا فاتت محاولات استلام المرتجع يلغى طلب الإرجاع ويجب إنشاء طلب جديد. إذا رفض طلب الإرجاع يشحن المنتج إلى العميل مرة أخرى، وتتم محاولتا إعادة توصيل خلال 7 أيام عمل، وإذا لم تنجحا يرجع المنتج إلى مخزن جوميا ويستلمه العميل بنفسه من هناك.",
+    "content_hash": "82434515959da386d055e230117c9268f2e7fa8422be809d8ef655e9ab25adc2"
+  },
+  {
+    "chunk_id": "return-policy-ar-006",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "مصاريف الشحن عند الاسترجاع",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "لا توجد مصاريف شحن في حالة إرجاع الطلب. ويرد مبلغ مصاريف الشحن الخاصة بالمنتجات المرتجعة، ويكون مبلغ الاسترداد شاملًا مصاريف الشحن.",
+    "content_hash": "7ccb5aa3bc3b639ce29e0e91ae3c5583e4e335958f27378b7ac1e84458822c52"
+  },
+  {
+    "chunk_id": "return-policy-ar-007",
+    "source_title": "سياسة الاسترجاع",
+    "source_url": "https://www.jumia.com.eg/ar/sp-return-policy-cp/",
+    "section": "قيمة الاسترداد",
+    "language": "ar",
+    "accessed_at": "2026-12-27",
+    "text": "للمنتجات المشتراة أثناء التخفيضات يرد نفس القيمة المدفوعة وليس القيمة الأصلية للمنتج. بعد اختيار وسيلة استرداد لا يمكن تغييرها لاحقًا. ترسل رسالة بريد إلكتروني ورسالة نصية عند رد المبلغ، وتختلف فترة الاسترداد حسب طريقة الدفع. يمكن متابعة حالة إرجاع الطلب عبر تحديثات البريد الإلكتروني ورسائل التطبيق.\n\nيمكن طلب فاتورة ضريبية بملء النموذج، وترسل الفاتورة الإلكترونية عبر البريد الإلكتروني خلال 3 أيام عمل.",
+    "content_hash": "dd62acb6ce9bd0708680eaa5e8358c5a8e809b3926b4c4b6275774a9310e8be6"
+  },
+  {
+    "chunk_id": "return-policy-001",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "How to Return a Product",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Returns are started and tracked from the Return Policy page. Go to Account, then Orders, choose the product, then choose how to hand over the return: pickup from home by a Jumia agent, or drop-off at the nearest pickup station.\n\nTo create a return: log in and open Orders, choose the order, choose the quantity and a detailed return reason, choose the refund method (for prepaid orders, the same payment method), choose the handover method, then review the details and submit the request. Customers can also contact Jumia.",
+    "content_hash": "09af0dd67aac9b7bf4a1271a14f7ee674038ae51a7c10a95edf864b7254b4b0c"
+  },
+  {
+    "chunk_id": "return-policy-002",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "Return Period",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Any product can be returned within 14 days of receipt if the customer changed their mind or the size does not fit, except excluded categories.\n\nReturns are accepted up to 30 days when there is a manufacturing defect. For example, a product received on 5 December can be returned for a defect until 5 January. Returns are not accepted after 30 days; with a warranty, the customer should visit an authorized service center.",
+    "content_hash": "5cf20a5730e0a63754dfcceb9cc48be668da5c1f34c9ea982c04f117404e86e0"
+  },
+  {
+    "chunk_id": "return-policy-003",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "Excluded Categories",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Change-of-mind returns exclude: perfumes, lingerie, underwear, swimwear, socks, skin care products, shaving products, cleaning products, wigs and hair extensions, beauty products, gold and silver bullion, silver jewelry, gold jewelry, earrings, baby care products, operating systems, food supplements, books and magazines, face masks, and groceries.\n\nSecond Chance products cannot be returned for change of mind or for a defect mentioned in the product description.",
+    "content_hash": "e8cc797d05334b1d68d532093dcbd83385d682f586eeea3f709f33a2e63d3f28"
+  },
+  {
+    "chunk_id": "return-policy-004",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "Electronics and Durable Goods",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "For electronics and durable goods with a warranty, request a tax invoice from the Return Policy page, then go to the nearest authorized service center for a technical report on the manufacturing defect. The page links to service center addresses and phone numbers. Without a warranty, contact Jumia.\n\nFor electronics, remove the password and delete personal data before returning, to avoid rejection.",
+    "content_hash": "1edb3bad483ff3922b8f72aab361bf042dcf5c292c6bd5ef555e014bc6fbe48d"
+  },
+  {
+    "chunk_id": "return-policy-005",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "Return Conditions and Notes",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "A change-of-mind return is not accepted if the factory seal has been opened.\n\nWrite the return reason in detail and mention the condition of the packaging.\n\nReport receiving a damaged product, a wrong color or size, missing accessories, or damaged packaging.\n\nLarge products such as refrigerators and freezers are returned only by contacting Jumia.\n\nAll accessories, the original packaging, and any free gift must be returned.\n\nThe full order does not have to be returned; individual items can be returned.\n\nIf a return request is rejected, the product is shipped back to the customer. If the customer refuses to receive it, it is not shipped again except by a new request or arrangement; if refused a second time, it is sent to the company warehouse for the customer to collect personally.\n\nThere is no exchange service. The alternative is to return the product according to the policy, then place a new order.",
+    "content_hash": "423f895106a7f75b947ab72cdbcc9642d79e50408e3ca69463c69a3781eb0ba9"
+  },
+  {
+    "chunk_id": "return-policy-006",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "Return Timeline",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "Create a return request online or contact Jumia. With home pickup, the agent comes within 2 to 5 business days. With drop-off, the product is delivered to a pickup station within 3 days.\n\nThe product is then transferred for reverse quality inspection in Cairo within 1 to 4 business days. Quality inspection takes one business day. The refund is then processed according to the Refund Policy timelines.\n\nMissing two return pickup attempts cancels the return request and requires a new request. If the agent is late, contact Jumia.\n\nIf the return reason is incorrect, the product is shipped back with two delivery attempts within 7 days; if both fail, it returns to the Jumia warehouse for the customer to collect personally.",
+    "content_hash": "9203141320e8939c55587269c25052eecc207433e7248014d126461bf2e62ada"
+  },
+  {
+    "chunk_id": "return-policy-007",
+    "source_title": "Return Policy",
+    "source_url": "https://www.jumia.com.eg/sp-return-policy-cp/",
+    "section": "Refund Method Notes",
+    "language": "en",
+    "accessed_at": "2026-12-27",
+    "text": "After the product is inspected and accepted, the refund starts. For cash payment: a voucher on the same day, a postal transfer in 3 business days, or a bank transfer in 6 business days. For prepaid payment, the refund goes to the same payment method, with timing depending on the method.\n\nThe refund method cannot be changed after it is chosen. If the customer cannot be reached to receive cash within a maximum of two days, the amount becomes a purchase voucher.\n\nWhen buying during a sale or with a voucher, the amount actually paid is refunded, not the original price. For example, 20 EGP paid for an item originally worth 40 EGP is refunded as 20 EGP.\n\nShipping fees for returned products are refunded as part of the refund amount. There are no shipping fees for returning an order.\n\nAn email and a text message are sent when the amount is refunded. Return status updates are sent by email and app messages.\n\nWarranty information is available through the warranty page link. A tax invoice is requested through a form and sent electronically by email within 3 business days.",
+    "content_hash": "cdfc734408277092bae2bfecfb6658e8fccbcaaf5be59fd8a635b4c92b888d96"
+  }
+]

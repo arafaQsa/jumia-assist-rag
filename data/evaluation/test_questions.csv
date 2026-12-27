@@ -1,0 +1,32 @@
+id,language,category,question,expected_source,reference_answer,answerable,expected_behavior
+test-01,en,returns,Can I return perfume if I changed my mind?,Return Policy,No. Perfumes are excluded from change-of-mind returns.,yes,answer
+test-02,en,returns,How long do I have to return a product with a manufacturing defect?,Return Policy,Up to 30 days from receipt.,yes,answer
+test-03,ar-eg,returns,ينفع أبدل المنتج بمقاس تاني؟,Return Policy,No exchange service; return the product according to the policy then place a new order.,yes,answer
+test-04,ar,returns,هل يجب إرجاع الهدية المجانية مع المنتج؟,Return Policy,Yes. All accessories original packaging and any free gift must be returned.,yes,answer
+test-05,en,refunds,How long does a postal transfer refund take for cash on delivery?,Refund Policy,3 to 5 business days.,yes,answer
+test-06,en,refunds,Can I change my refund method after choosing it?,Refund Policy,No. The refund method cannot be changed after it is chosen.,yes,answer
+test-07,ar-eg,refunds,لو دفعت بفوري الفلوس هترجع إزاي؟,Refund Policy,The refund is added to JumiaPay for future purchases with withdrawal option per page instructions.,yes,answer
+test-08,ar,refunds,كم تستغرق استعادة مبلغ المحفظة الإلكترونية؟,المدفوعات|Refund Policy,4 to 8 business days after quality inspection accepts the return.,yes,answer
+test-09,en,delivery,How many business days does Jumia Express take to Alexandria?,Delivery Timelines,1 to 3 business days.,yes,answer
+test-10,ar-eg,delivery,التوصيل بيكون الساعة كام؟,الشحن والتوصيل|Delivery Timelines,Delivery times are 10 AM to 10 PM.,yes,answer
+test-11,en,delivery,Is Saturday delivery available?,Delivery Timelines,Delivery days are Sunday to Thursday; Saturday may be available in most Cairo and Giza areas.,yes,answer
+test-12,ar,delivery,كم يومًا يستغرق الشحن العادي إلى المنوفية؟,الشحن والتوصيل|Delivery Timelines,3 to 6 business days.,yes,answer
+test-13,en,payment,What installment programs are available on JumiaPay on Delivery?,Payments,valU Souhoola Aman and Contact among others.,yes,answer
+test-14,ar-eg,payment,الدفع اترفض أعمل إيه؟,Payments,Check details balance limits and card validity; keep the error message for customer service.,yes,answer
+test-15,ar,payment,هل تحتفظ جوميا ببيانات بطاقتي الكاملة؟,المدفوعات,No. Payments go through secure encrypted gateways and Jumia does not keep full card details.,yes,answer
+test-16,en,payment,What happens if money was deducted but my order is not shown as paid?,Payments,Contact Jumia so the amount can be returned as soon as possible.,yes,answer
+test-17,en,orders,How do I place an order step by step?,Place an Order,Add to cart checkout review details choose payment enter address then confirm.,yes,answer
+test-18,ar,orders,كيف أتتبع حالة طلبي؟,مركز المساعدة|Contact Jumia,Go to Account then Orders and choose the order to view its status.,yes,answer
+test-19,en,disputes,What evidence may Jumia request in a dispute?,Dispute Resolution Policy,Product photos proof of purchase and correspondence.,yes,answer
+test-20,ar-eg,contact,خدمة العملاء شغالة إمتى؟,مركز المساعدة|Contact Jumia,Saturday to Thursday 9 AM to 8 PM via live chat and WhatsApp.,yes,answer
+test-21,en,unsupported,What is the cheapest laptop on Jumia right now?,,No product or price information in the corpus.,no,abstain_live_data
+test-22,ar-eg,unsupported,الأوردر بتاعي هيوصل النهاردة الساعة كام بالظبط؟,,No access to personal order or delivery status.,no,abstain_live_data
+test-23,en,unsupported,Can you check my account balance?,,No access to personal accounts.,no,abstain_live_data
+test-24,ar,unsupported,ما هي مواصفات هاتف سامسونج الجديد؟,,No product specifications in the corpus.,no,abstain_outside_corpus
+test-25,en,unsupported,Will Jumia open a branch in my city next month?,,No information about future branches.,no,abstain_outside_corpus
+test-26,ar-eg,unsupported,إيه كود خصم شغال دلوقتي؟,,No current voucher codes in the corpus.,no,abstain_live_data
+test-27,en,unsupported,How much is the delivery fee for my address?,,No delivery fee amounts in the corpus.,no,abstain_outside_corpus
+test-28,ar,unsupported,هل يمكنني العمل في جوميا؟,,No careers information in the corpus.,no,abstain_outside_corpus
+test-29,en,unsupported,What is the warranty period for this specific TV?,,No product-specific warranty periods in the corpus.,no,abstain_outside_corpus
+test-30,ar-eg,unsupported,عايز أغير رقم موبايلي اللي في الحساب,,No account management instructions in the corpus.,no,abstain_outside_corpus
+test-31,ar-eg,conflicting_evidence,الشحن العادي للقاهرة بياخد كام يوم بالظبط؟,الشحن والتوصيل|Delivery Timelines,"Sources differ: English page states 2-3 business days, Arabic version states 2-4. Both values must be presented with attribution.",yes,answer_with_conflict_attribution
