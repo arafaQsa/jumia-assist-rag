@@ -23,8 +23,15 @@ def load_retriever():
     chunks = load_chunks(BASE_DIR / "data" / "processed" / "chunks.json")
     embedder = SentenceTransformerEmbedder()
     embeddings_path = BASE_DIR / "data" / "processed" / "embeddings.npy"
+    embeddings_json = BASE_DIR / "data" / "processed" / "embeddings.json"
     if embeddings_path.exists():
         embeddings = np.load(embeddings_path)
+    elif embeddings_json.exists():
+        import json
+
+        embeddings = np.asarray(
+            json.loads(embeddings_json.read_text(encoding="utf-8")), dtype=np.float32
+        )
     else:
         embeddings = embedder.encode_passages([chunk["text"] for chunk in chunks])
     return DenseRetriever(chunks, embeddings, embedder)
@@ -46,7 +53,7 @@ def answer_question(question, retriever):
     if not has_sufficient_evidence(evidence, DENSE_THRESHOLD):
         return ABSTENTION_MESSAGES[language], evidence, "abstained"
     api_key = get_secret("GEMINI_API_KEY")
-    model_name = get_secret("GEMINI_MODEL") or "gemini-helium"
+    model_name = get_secret("GEMINI_MODEL") or "gemini-3.5-flash-lite"
     if not api_key:
         notice = (
             "وضع الاستخراج المؤقت: لم يتم إعداد مفتاح Gemini بعد، لذلك أعرض الأدلة المسترجعة فقط دون توليد إجابة."
@@ -80,6 +87,11 @@ st.caption(
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
+
+try:
+    load_retriever()
+except Exception:
+    pass
 
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
