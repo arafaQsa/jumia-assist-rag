@@ -6,14 +6,17 @@ This project is not affiliated with, endorsed by, or deployed for Jumia. It cann
 
 ## Status
 
-Milestone 1 retrieval pipeline implemented and measured on a development set
-(8 answerable questions in English, Modern Standard Arabic, and Egyptian Arabic):
+Complete and deployed: bilingual RAG over 13 official Jumia Egypt Help Center
+source files (55 chunks), with a Streamlit app, dense retrieval
+(multilingual-e5-small), a TF-IDF baseline, and Gemini generation.
 
+Development set (8 answerable questions, used for tuning):
 - Dense retrieval: Recall@3 = 1.000 (8/8), MRR = 1.000
-- Lightweight TF-IDF baseline: Recall@3 = 1.000 (8/8), MRR = 0.875
+- Lightweight TF-IDF baseline: Recall@3 = 1.000 (8/8), MRR = 0.812
 
-The corpus contains 13 official source files and 55 chunks. Final evaluation on a
-held-out set of at least 30 questions has not run yet.
+Held-out test set (31 frozen questions, never used for tuning):
+Hit@3 17/21 exact source (21/21 including equivalent Arabic/English source),
+correct abstention 8/10 including model abstention. See Results below.
 
 Known source discrepancy: Cairo/Giza Standard Shipping is 2-3 business days on the
 English delivery page and 2-4 business days on the Arabic version. Both values are
